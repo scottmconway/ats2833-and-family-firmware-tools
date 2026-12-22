@@ -1,0 +1,27 @@
+.venv/
+__pycache__/
+
+# Device dumps, vendor packages, extracted helpers and backups
+backups/
+/helper/mp_usb_andes.S
+*.[bB][iI][nN]
+*.[fF][wW]
+*.[zZ][iI][pP]
+*.sha256
+
+# Decoded images and extracted audio
+*.d/
+decoded/
+sdfs/
+files/
+manifest.sqlite*
+*.[aA][cC][tT]
+*.[wW][aA][vV]
+
+# Device manifests and pairing reports can contain secrets.
+reports/
+*.json
+!/act-tools/data/act_tables.json
+!/atstool/data/actions-cipher-matrix.json
+*.pcap
+*.pcapng

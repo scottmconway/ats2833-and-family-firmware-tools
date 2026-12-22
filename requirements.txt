@@ -1,0 +1,4 @@
+pyusb>=1.2
+numpy>=1.24
+# Optional: lets act-encode read MP3/FLAC/... (WAV works without it)
+# av>=12

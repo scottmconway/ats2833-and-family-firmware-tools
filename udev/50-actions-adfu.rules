@@ -1,0 +1,2 @@
+# Actions Semiconductor ADFU (firmware-update mode) devices: give the logged-in user access.
+SUBSYSTEM=="usb", ATTRS{idVendor}=="10d6", ATTRS{idProduct}=="10d6", MODE="0660", TAG+="uaccess"
